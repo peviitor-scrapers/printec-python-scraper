@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-11-28T15:13:46.564644+00:00",
+  "validatedAt": "2026-12-04T12:30:16.790923+00:00",
   "source": "ANAF",
   "brand": "Printec",
   "anaf": {
@@ -56,18 +56,7 @@
     "onrcStatus": 0,
     "onrcStatusLabel": "Funcțiune"
   },
-  "peviitor": {
-    "id": "9225910",
-    "company": "PRINTEC GROUP ROMANIA SRL",
-    "brand": "PRINTEC",
-    "status": "activ",
-    "location": [
-      "Bucureşti Sectorul 2"
-    ],
-    "lastScraped": "2026-08-02",
-    "_version_": 1882588568327553024,
-    "_root_": "9225910"
-  },
+  "peviitor": null,
   "summary": {
     "company": "PRINTEC GROUP ROMANIA SRL",
     "cif": "9225910",
