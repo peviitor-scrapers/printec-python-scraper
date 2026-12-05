@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-04T14:29:57.799523+00:00",
+  "validatedAt": "2026-12-05T15:20:13.698831+00:00",
   "source": "ANAF",
   "brand": "Printec",
   "anaf": {
@@ -56,7 +56,25 @@
     "onrcStatus": 0,
     "onrcStatusLabel": "Funcțiune"
   },
-  "peviitor": null,
+  "peviitor": {
+    "id": "09225910",
+    "company": "PRINTEC GROUP ROMANIA SRL",
+    "brand": "Printec",
+    "status": "activ",
+    "location": [
+      "MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS. PIPERA, NR.43, CLADIREA B-FLOREASCA PARK, ET.3 SI PARTE"
+    ],
+    "website": [
+      "https://www.printecgroup.com"
+    ],
+    "career": [
+      "https://apply.workable.com/printec/"
+    ],
+    "lastScraped": "2026-12-04",
+    "scraperFile": "https://github.com/amaliatanase/printec-python-scraper/actions/workflows/scrape.yml",
+    "_version_": 1883656261946310656,
+    "_root_": "09225910"
+  },
   "summary": {
     "company": "PRINTEC GROUP ROMANIA SRL",
     "cif": "9225910",
