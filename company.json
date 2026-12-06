@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-05T15:20:13.698831+00:00",
+  "validatedAt": "2026-12-06T15:23:56.326833+00:00",
   "source": "ANAF",
   "brand": "Printec",
   "anaf": {
@@ -70,9 +70,9 @@
     "career": [
       "https://apply.workable.com/printec/"
     ],
-    "lastScraped": "2026-12-04",
+    "lastScraped": "2026-12-05",
     "scraperFile": "https://github.com/amaliatanase/printec-python-scraper/actions/workflows/scrape.yml",
-    "_version_": 1883656261946310656,
+    "_version_": 1883750021717819392,
     "_root_": "09225910"
   },
   "summary": {
