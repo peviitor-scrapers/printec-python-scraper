@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-06T15:23:56.326833+00:00",
+  "validatedAt": "2026-12-07T18:44:34.272778+00:00",
   "source": "ANAF",
   "brand": "Printec",
   "anaf": {
@@ -57,23 +57,16 @@
     "onrcStatusLabel": "Funcțiune"
   },
   "peviitor": {
-    "id": "09225910",
+    "id": "9225910",
     "company": "PRINTEC GROUP ROMANIA SRL",
-    "brand": "Printec",
     "status": "activ",
     "location": [
-      "MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS. PIPERA, NR.43, CLADIREA B-FLOREASCA PARK, ET.3 SI PARTE"
+      "judet: Bucureşti",
+      "localitate: Bucureşti Sectorul 2",
+      "adresa: România, Bucureşti, Bucureşti Sectorul 2, PIPERA, 43, 2, CLADIREA B, ETAJ 3 SI PARTER"
     ],
-    "website": [
-      "https://www.printecgroup.com"
-    ],
-    "career": [
-      "https://apply.workable.com/printec/"
-    ],
-    "lastScraped": "2026-12-05",
-    "scraperFile": "https://github.com/amaliatanase/printec-python-scraper/actions/workflows/scrape.yml",
-    "_version_": 1883750021717819392,
-    "_root_": "09225910"
+    "_version_": 1883876031231688709,
+    "_root_": "9225910"
   },
   "summary": {
     "company": "PRINTEC GROUP ROMANIA SRL",
