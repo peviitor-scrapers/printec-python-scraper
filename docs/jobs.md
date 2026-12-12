@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS. PIPERA, NR.43, CLADIREA B-FLOREASCA PARK, ET.3 SI PARTE |
 | Website | [https://www.printecgroup.com](https://www.printecgroup.com) |
 | Careers | [https://apply.workable.com/printec/](https://apply.workable.com/printec/) |
-| Last Scraped | 2026-12-11 |
+| Last Scraped | 2026-12-12 |
 
 ## Current Job Listings (2)
 
-_Generated: 2026-12-11T23:00:20.735282+00:00_
+_Generated: 2026-12-12T21:46:00.013802+00:00_
 
 ### Account Manager
 
