@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-19T11:38:47.581281+00:00",
+  "validatedAt": "2026-12-20T11:46:45.855668+00:00",
   "source": "ANAF",
   "brand": "Printec",
   "anaf": {
@@ -65,7 +65,9 @@
       "localitate: Bucureşti Sectorul 2",
       "adresa: România, Bucureşti, Bucureşti Sectorul 2, PIPERA, 43, 2, CLADIREA B, ETAJ 3 SI PARTER"
     ],
-    "_version_": 1883876031231688709,
+    "blocked": "no",
+    "noscraper": "no",
+    "_version_": 1885004513820016646,
     "_root_": "9225910"
   },
   "summary": {
